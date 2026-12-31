@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A khat for Priji ♡</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true">
+  <div id="stars"></div>
+  <i class="shoot"></i>
+  <div class="moon"></div>
+  <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
+  <div id="town"></div>
+</div>
+<canvas id="fx"></canvas>
+
+<button id="musicBtn" class="hidden" aria-label="Music on or off">♫</button>
+<div id="countdown" class="hidden"></div>
+
+<!-- COVER -->
+<section id="cover">
+  <h1 id="coverTitle"></h1>
+  <p id="coverSub"></p>
+  <button id="envelope" aria-label="Open the letter">
+    <span class="flap"></span><span class="ribbon"></span><span class="seal">♡</span><span class="lock">🔒</span>
+    <span class="to"></span>
+  </button>
+  <p class="small">it's locked with a code 🔐 tap the seal</p>
+</section>
+
+<!-- LOCK -->
+<div id="lock" class="modal hidden">
+  <div class="pad">
+    <button class="x" data-close aria-label="Close">×</button>
+    <div class="biglock">🔒</div>
+    <h3>This khat is sealed</h3>
+    <div class="tag" id="hint"></div>
+    <div id="boxes"><b></b><b></b><b></b><b></b></div>
+    <div id="keys"></div>
+  </div>
+</div>
+
+<!-- THE KHAT -->
+<section id="khat" class="hidden">
+  <div id="paperWrap">
+    <div id="paper"></div>
+    <button class="nav prev" id="prev" aria-label="Previous page">‹</button>
+    <button class="nav next" id="next" aria-label="Next page">›</button>
+    <div id="pageNo"></div>
+  </div>
+</section>
+
+<div id="zoom" class="modal hidden"><figure><img alt=""><figcaption></figcaption></figure></div>
+
+<audio id="song" src="assets/media/song.mp3" loop preload="auto"></audio>
+<audio id="voice" src="assets/media/voice-note.mp3" preload="metadata"></audio>
+
+<script src="config.js"></script>
+<script src="art.js"></script>
+<script src="games.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
